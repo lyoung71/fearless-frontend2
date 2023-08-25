@@ -7,6 +7,21 @@ function LocationForm(props) {
     const [city, setCity] = useState('');
     const [state, setState] = useState('');
 
+    const fetchData = async() => {
+        const url = 'http://localhost:8000/api/states/';
+
+        const response = await fetch(url);
+
+        if (response.ok) {
+          const data = await response.json();
+          setStates(data.states);
+
+        }
+    }
+    useEffect(() => {
+        fetchData();
+    }, []);
+
     const handleNameChange = (event) => {
         const value = event.target.value;
         setName(value);
@@ -56,21 +71,9 @@ function LocationForm(props) {
     }
 
 
-    const fetchData = async() => {
-    const url = 'http://localhost:8000/api/states/';
 
-    const response = await fetch(url);
 
-    if (response.ok) {
-      const data = await response.json();
-      setStates(data.states);
 
-    }
-}
-
-  useEffect(() => {
-    fetchData();
-  }, []);
 
   return(
         <div className="row">
