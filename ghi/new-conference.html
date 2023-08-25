@@ -11,75 +11,75 @@
 </head>
 <body>
   <header>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="/">Conference GO!</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+    <nav className="navbar navbar-expand-lg navbar-light bg-light">
+      <div className="container-fluid">
+        <a className="navbar-brand" href="/">Conference GO!</a>
+        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span className="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="/">Home</a>
+        <div className="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+            <li className="nav-item">
+              <a className="nav-link" aria-current="page" href="/">Home</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link d-none" id="new-location-link" aria-current="page" href="new-location.html">New location</a>
+            <li className="nav-item">
+              <a className="nav-link d-none" id="new-location-link" aria-current="page" href="new-location.html">New location</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link active" id="new-conference-link" aria-current="page" href="new-conference.html">New conference</a>
+            <li className="nav-item">
+              <a className="nav-link active" id="new-conference-link" aria-current="page" href="new-conference.html">New conference</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="new-presentation.html">New presentation</a>
+            <li className="nav-item">
+              <a className="nav-link" aria-current="page" href="new-presentation.html">New presentation</a>
             </li>
           </ul>
-          <form class="d-flex">
-            <input class="form-control me-2" type="search" placeholder="Search conferences" aria-label="Search">
-            <button class="btn btn-outline-success me-2" type="submit">Search</button>
-            <a class="btn btn-primary me-2" href="attend-conference.html">Attend!</a>
-            <a class="btn btn-outline-primary me-2 d-none" id="login-button" href="login.html">Login</a>
+          <form className="d-flex">
+            <input className="form-control me-2" type="search" placeholder="Search conferences" aria-label="Search">
+            <button className="btn btn-outline-success me-2" type="submit">Search</button>
+            <a className="btn btn-primary me-2" href="attend-conference.html">Attend!</a>
+            <a className="btn btn-outline-primary me-2 d-none" id="login-button" href="login.html">Login</a>
           </form>
         </div>
       </div>
     </nav>
   </header>
   <main>
-    <div class="container">
-      <div class="row">
-        <div class="offset-3 col-6">
-          <div class="shadow p-4 mt-4">
+    <div className="container">
+      <div className="row">
+        <div className="offset-3 col-6">
+          <div className="shadow p-4 mt-4">
             <h1>Create a new conference</h1>
             <form id="create-conference-form">
-                <div class="form-floating mb-3">
-                    <input placeholder="Name" required type="text" id="name" name="name" class="form-control">
-                    <label for="name">Name</label>
+                <div className="form-floating mb-3">
+                    <input placeholder="Name" required type="text" id="name" name="name" className="form-control">
+                    <label htmlhtmlFor="name">Name</label>
                 </div>
-                <div class="form-floating mb-3">
-                    <input placeholder="Start date" required type="date" id="starts" name="starts" class="form-control">
-                    <label for="starts">Start date</label>
+                <div className="form-floating mb-3">
+                    <input placeholder="Start date" required type="date" id="starts" name="starts" className="form-control">
+                    <label htmlhtmlFor="starts">Start date</label>
                 </div>
-                <div class="form-floating mb-3">
-                    <input placeholder="End date" required type="date" id="ends" name="ends" class="form-control">
-                    <label for="ends">End date</label>
+                <div className="form-floating mb-3">
+                    <input placeholder="End date" required type="date" id="ends" name="ends" className="form-control">
+                    <label htmlhtmlFor="ends">End date</label>
                 </div>
-                <div class="form-floating mb-3">
-                    <input placeholder="Max presentations" required type="number" id="max_presentations" name="max_presentations" class="form-control">
-                    <label for="max_presentations">Max presentations</label>
+                <div className="form-floating mb-3">
+                    <input placeholder="Max presentations" required type="number" id="max_presentations" name="max_presentations" className="form-control">
+                    <label htmlhtmlFor="max_presentations">Max presentations</label>
                 </div>
-                <div class="form-floating mb-3">
-                    <input placeholder="Max attendees" required type="number" id="max_attendees" name="max_attendees" class="form-control">
-                    <label for="max_attendees">Max attendees</label>
+                <div className="form-floating mb-3">
+                    <input placeholder="Max attendees" required type="number" id="max_attendees" name="max_attendees" className="form-control">
+                    <label htmlhtmlFor="max_attendees">Max attendees</label>
                 </div>
-                <div class="mb-3">
-                    <label for="location" class="form-label">Location</label>
-                    <select required id="location" name="location" class="form-select">
+                <div className="mb-3">
+                    <label htmlhtmlFor="location" className="form-label">Location</label>
+                    <select required id="location" name="location" className="form-select">
                         <option selected value="">Choose a location</option>
                     </select>
                 </div>
-                <div class="mb-3">
-                    <label for="description" class="form-label">Description</label>
-                    <textarea class="form-control" id="description" name="description" placeholder="Description" rows="3"></textarea>
+                <div className="mb-3">
+                    <label htmlhtmlFor="description" className="form-label">Description</label>
+                    <textarea className="form-control" id="description" name="description" placeholder="Description" rows="3"></textarea>
                 </div>
-                <button class="btn btn-primary">Create</button>
+                <button className="btn btn-primary">Create</button>
             </form>
           </div>
         </div>

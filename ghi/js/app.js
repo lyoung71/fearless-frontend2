@@ -1,14 +1,14 @@
 function createCard(name, location, description, pictureUrl, start, end) {
   return `
-    <div class="card shadow mb-3">
-      <img src="${pictureUrl}" class="card-img-top">
-      <div class="card-body">
-        <h5 class="card-title">${name}</h5>
-        <h6 class="card-subtitle mb-2 text-muted">${location}</h6>
-        <p class="card-text">${description}</p>
+    <div className="card shadow mb-3">
+      <img src="${pictureUrl}" className="card-img-top">
+      <div className="card-body">
+        <h5 className="card-title">${name}</h5>
+        <h6 className="card-subtitle mb-2 text-muted">${location}</h6>
+        <p className="card-text">${description}</p>
       </div>
-      <div class="card-footer">
-        <small class="text-muted">${start} - ${end}</small>
+      <div className="card-footer">
+        <small className="text-muted">${start} - ${end}</small>
       </div>
     </div>
   `;
@@ -16,9 +16,9 @@ function createCard(name, location, description, pictureUrl, start, end) {
 
 function createAlert(message, type) {
   return `
-    <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+    <div className="alert alert-${type} alert-dismissible fade show" role="alert">
       ${message}
-      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      <button type="button" className="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
     </div>
   `;
 }
@@ -41,17 +41,17 @@ function handleResponseError(response) {
 function generatePlaceholders(amount) {
   for (let i = 0; i < amount; i++) {
     const html = `
-      <div class="card" aria-hidden="true">
-        <div class="card-body">
-          <h5 class="card-title placeholder-glow">
-            <span class="placeholder col-6"></span>
+      <div className="card" aria-hidden="true">
+        <div className="card-body">
+          <h5 className="card-title placeholder-glow">
+            <span className="placeholder col-6"></span>
           </h5>
-          <p class="card-text placeholder-glow">
-            <span class="placeholder col-7"></span>
-            <span class="placeholder col-4"></span>
-            <span class="placeholder col-4"></span>
-            <span class="placeholder col-6"></span>
-            <span class="placeholder col-8"></span>
+          <p className="card-text placeholder-glow">
+            <span className="placeholder col-7"></span>
+            <span className="placeholder col-4"></span>
+            <span className="placeholder col-4"></span>
+            <span className="placeholder col-6"></span>
+            <span className="placeholder col-8"></span>
           </p>
         </div>
       </div>
