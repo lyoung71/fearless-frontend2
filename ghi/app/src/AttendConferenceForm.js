@@ -38,7 +38,9 @@ function AttendConferenceForm() {
     };
     const attendeeResponse = await fetch(attendeeUrl, fetchOptions);
     if (attendeeResponse.ok) {
-      setConference('');
+      const newAttendee = await attendeeResponse.json();
+      console.log(newAttendee)
+      setConference('');;
       setName('');
       setEmail('');
       setHasSignedUp(true);
@@ -134,3 +136,5 @@ function AttendConferenceForm() {
     </div>
   );
 }
+
+export default AttendConferenceForm
